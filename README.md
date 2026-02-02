@@ -154,12 +154,3 @@ After the tests finish, check:
 * Add better reports (Extent Reports)
 * Run tests automatically using CI/CD
 
----
-
-## 📄 License
-
-*Add license info here if needed.*
-
----
-
-If you want, I can make this **even simpler**, add **step-by-step screenshots**, or rewrite it like **class notes** for learning mobile automation 📘✨
